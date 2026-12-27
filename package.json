@@ -1,0 +1,32 @@
+{
+  "name": "ledgerflow",
+  "version": "1.0.0",
+  "description": "A digital banking simulation focused on double-entry accounting, secure fund transfers, and reliable transaction processing.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "npx nodemon server.js",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shixamrawat/LedgerFlow.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/shixamrawat/LedgerFlow/issues"
+  },
+  "homepage": "https://github.com/shixamrawat/LedgerFlow#readme",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
